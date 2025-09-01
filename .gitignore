@@ -1,0 +1,53 @@
+# ARM Boot Code - Git Ignore File
+
+# Build artifacts
+build/
+*.o
+*.elf
+*.bin
+*.dis
+*.a
+*.so
+
+# Linker scripts (generated)
+boot.lds
+
+# Cross-compiler artifacts
+*.map
+*.lst
+*.hex
+*.srec
+
+# Debug files
+*.gdb
+core
+*.dmp
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ARM toolchain specific
+*.axf
+*.scr
